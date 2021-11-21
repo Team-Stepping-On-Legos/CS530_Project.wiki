@@ -10,11 +10,17 @@ User Manual for Application as is
 	Web
 
 Setting up Server for hosting
+
   -Setting up and configuring Firebase
+
   -Setting up and configuring new Mongo instance
+
     -Setting up new MongoDB, and configuring tables
+
     -Setting up tables values (i.e. categories)
+
   -Setting up Google Calendar with the Application
+
   -Setting up local manifest/environment files and endpoint values
 
 Setting up Endpoint project files in the flutter app
