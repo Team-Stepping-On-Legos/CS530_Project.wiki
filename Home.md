@@ -12,7 +12,10 @@ In conjunction with the components, the application relies on the following serv
 * Firebase authentication
 * Google calendar
 
+See below image for how these components and services are interconnected.
+
 ![projectdesign](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/projectdesign.png?raw=true)
+
 
 
 User Manual for Application as is
