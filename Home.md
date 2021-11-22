@@ -23,9 +23,17 @@ The primary user interface is the mobile application, where regular users will b
 
 [More info on using the mobile application](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Using-the-Mobile-Application)
 
+
 The second user interface is the web-view. This interface is designed to be used by an administrator from a central authority that will be managing events and notifications. From this web-view, the administrator will be able to create, delete, edit events tied to a Google Calendar and can tag these events with categories to ensure that only interested users will see them in the user's instance of the mobile application. Additionally, the administrator can send messages to the user base the can be tagged in a similar manner to the events.
 
 [More info on using the web-view](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Using-of-the-Webview)
+
+
+# Configuring the project
+
+
+
+
 
 User Manual for Application as is
 	Mobile
