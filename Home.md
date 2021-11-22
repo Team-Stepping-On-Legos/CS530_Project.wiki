@@ -1,5 +1,5 @@
 # Introduction to the Voluntary Spam project
-Welcome to the team Stepping On Legos, Voluntary Spam project wiki! This project was built by the Stepping on Legos team for the Advanced Software Engineering class, CS530, at Central Connecticut State University (CCSU). The intent is that the of the project was such that it could be extended and tailored to specific use-cases by future teams of CCSU students, and in the spirit of this goal a detailed wiki detailing the project design and configuration instructions has been provided here.
+Welcome to the team Stepping On Legos, Voluntary Spam project wiki! This project was built by the Stepping on Legos team for the Advanced Software Engineering class, CS530, at Central Connecticut State University (CCSU). The intent of the project is such that it the project could be extended and/or tailored to specific use-cases by future teams of CCSU students. In the spirit of this goal a detailed wiki detailing the project design and configuration instructions has been provided here.
 
 # Project Design
 The project is composed of several separate components, designed to be interoperable with one another. These components are as follows:
@@ -16,7 +16,16 @@ See below image for how these components and services are interconnected.
 
 ![projectdesign](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/projectdesign.png?raw=true)
 
+# User Interfaces
+The project utilizes two user interfaces on how the user will interact with the application. 
 
+The primary user interface is the mobile application, where regular users will be able to subscribe to different category tags, view calendar events tagged with categories they've subscribed to and receive notifications tagged with categories they've subscribed to.
+
+[More info on using the mobile application](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Using-the-Mobile-Application)
+
+The second user interface is the web-view. This interface is designed to be used by an administrator from a central authority that will be managing events and notifications. From this web-view, the administrator will be able to create, delete, edit events tied to a Google Calendar and can tag these events with categories to ensure that only interested users will see them in the user's instance of the mobile application. Additionally, the administrator can send messages to the user base the can be tagged in a similar manner to the events.
+
+[More info on using the web-view](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Using-of-the-Webview)
 
 User Manual for Application as is
 	Mobile
