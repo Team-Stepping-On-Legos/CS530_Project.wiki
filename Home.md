@@ -13,8 +13,6 @@ In conjunction with the components, the application relies on the following serv
 * Google calendar
 
 
-
-
 User Manual for Application as is
 	Mobile
 	Web
