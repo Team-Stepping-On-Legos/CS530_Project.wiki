@@ -11,6 +11,7 @@ OAuth authentication: https://developers.google.com/calendar/api/guides/auth
 Google Cloud Platform Console: https://console.cloud.google.com/home/
 
 ## Configuring Google Cloud Account
+
 1. Click the hamburger, and go to APIs & Services
 
 ![Picture 0](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_0.png?raw=true)
