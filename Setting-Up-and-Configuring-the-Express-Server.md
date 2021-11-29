@@ -3,9 +3,54 @@
 # Configuring End Points
 
 # Configuring Google Calendar
+## Relevant Resources
+Node.Js quick start guide: https://developers.google.com/calendar/api/quickstart/nodejs
 
+OAuth authentication: https://developers.google.com/calendar/api/guides/auth
+
+Google Cloud Platform Console: https://console.cloud.google.com/home/
+
+## Configuring Google Cloud Account
+1. Click the hamburger, and go to APIs & Services
+
+![Picture 0](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_0.png?raw=true)
+
+2. Click “Enable APIs and Services”
+
+![Picture 1](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_1.png?raw=true)
+
+3. Search for “Google Calendar API” and select it
+
+![Picture 2](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_2.png?raw=true)
+
+4. Click on Manage
+
+![Picture 3](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_3.png?raw=true)
+
+5. Follow these instructions to create credentials to use: https://developers.google.com/calendar/api/guides/auth
+
+  a. When completed, you should have a service account that is an email address. Make a note of that email.
+
+![Picture 4](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_4.png?raw=true)
+
+6. Click on the Client ID associated with the service account (in the example above, it’s “VS-desktop-credentials”
+
+7. On the ID page, make note of the Client ID and Client secret, and copy it into the env.js file in the code
+
+![Picture 5](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_5.png?raw=true)
+
+![Picture 6](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_6.png?raw=true)
+
+8. Next at the top, click “Download JSON”
+
+  a. The JSON data from the downloaded file needs to be copied into the env.js file in either the productionCredentials, localCredentials, or both (depending on your set up)
+
+![Picture 7](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_7.png?raw=true)
+
+## Configuring Calendar
 
 # PLACE HOLDER [DELETE AFTER INTEGRATION OF INFO INTO THE WIKI]
+
 
 ### Installation
 
