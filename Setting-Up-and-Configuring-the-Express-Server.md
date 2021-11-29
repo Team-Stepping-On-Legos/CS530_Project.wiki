@@ -49,8 +49,20 @@ Google Cloud Platform Console: https://console.cloud.google.com/home/
 
 ## Configuring Calendar
 
-# PLACE HOLDER [DELETE AFTER INTEGRATION OF INFO INTO THE WIKI]
+1. Create google account (or use your existing one)
 
+2. View the settings of the calendar you wish to use
+
+![Picture 8](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_8.png?raw=true)
+
+3. Scroll down to “Share with specific people” and add the email address copied from the Google Console
+
+![Picture 9](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_9.png?raw=true)
+
+Make sure the permission is set to “Make changes to events”.
+
+
+# PLACE HOLDER [DELETE AFTER INTEGRATION OF INFO INTO THE WIKI]
 
 ### Installation
 
