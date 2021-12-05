@@ -14,7 +14,7 @@ In conjunction with the components, the application relies on the following serv
 
 See below image for how these components and services are interconnected.
 
-![projectdesign](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/projectdesign.png?raw=true)
+![projectdesign](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/projectdesign_updated.png?raw=true)
 
 # User Interfaces
 The project utilizes two user interfaces on how the user will interact with the application. 
