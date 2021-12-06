@@ -112,7 +112,7 @@ Google Cloud Platform Console: https://console.cloud.google.com/home/
 
 ![Picture 4](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/calendar_setup_4.png?raw=true)
 
-6. Click on the Client ID associated with the service account (in the example above, it’s “VS-desktop-credentials”
+6. Click on the Client ID associated with the service account (in the example above, it’s “Voluntary Spam Calendar App”
 
 7. On the ID page, make note of the Client ID and Client secret, and copy it into the env.js file in the code
 
