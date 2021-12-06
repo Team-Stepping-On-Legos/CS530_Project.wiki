@@ -1,5 +1,7 @@
 # Preface Notes
-This project was designed with the intent to use MongoDB for data persistence. Below is a helpful reference to familiarize yourself with MongoDB and NoSQL databases if you wish to use or extent this project.
+To use a different database, the entire server code would need to be rewritten. Due to time constraints, a generic interface was not created for Mongo, since it requires the use of Promises, while many other DB technologies do not. It would be possible to use Amazon DynamoDB easily, since it is compatible with Mongo. However, the mobile apps and website all rely on the JSON responses from a NoSQL database. If a relational database were to be used, the responses would be to be turned into JSON before sending to the respective clients.
+
+Below is a helpful reference to familiarize yourself with MongoDB and NoSQL databases if you wish to use or extent this project.
 
 https://docs.atlas.mongodb.com/getting-started/
 
