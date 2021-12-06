@@ -1,7 +1,79 @@
 # Configuring Environment Files
+The env.js file contains all of the connection information the application needs. However, because of the sensitive nature of the information in the file, it should be kept out of source control. If the file is updated, it will need to be manually distributed to the new instance of the project.
 
-# Configuring End Points
+The contents of the 'env.js' file should be the follows, with the exception that all values 'XXXXXXXXXXXXXX' are replaced with the appropriate values for your project. Please also note that the below excerpt has been set up to be hosted on localhost on port 5001; these values can be changed as appropriate to your project. 
 
+`const env = {};
+
+env.runtime = {
+   node: (typeof process === 'object' && typeof require === 'function'),
+   service: (typeof importScripts === 'function'),
+   browser: (typeof window === 'object'),
+};
+
+env.hostAddress = 'http://localhost';
+env.httpPort = 5001;
+
+// users have to update everything below with their own values
+
+env.remoteWebHooksAddress = 'https://XXXXXXXXXXXXXX';
+
+env.mongoDbPassword = 'XXXXXXXXXXXXXX';
+env.databaseName = 'cs530';
+env.mongoDbConnectionString = `mongodb+srv://app:${env.mongoDbPassword}@cluster0.akayx.mongodb.net/${env.databaseName}?retryWrites=true&w=majority`;
+
+env.firebaseMessageEndpoint = 'https://fcm.googleapis.com/fcm/send';
+env.firebaseMessagePrivateKey = 'XXXXXXXXXXXXXX';
+
+env.googleCalendarPushNotificationsEmail = "XXXXXXXXXXXXXX@gmail.com";
+env.googleCalendarPushNotificationsWatchUrl = "https://www.googleapis.com/calendar/v3/calendars/" + env.googleCalendarPushNotificationsEmail + "/events/watch";
+
+env.googleAcctClientID = "XXXXXXXXXXXXXX";
+env.googleAcctClientSecret = "XXXXXXXXXXXXXX";
+env.googleAcctApiKey = "XXXXXXXXXXXXXX";
+
+
+env.googleCalendar = {
+   clientId: 'XXXXXXXXXXXXXX',
+   clientSecret: 'XXXXXXXXXXXXXX',
+   calendarId: 'XXXXXXXXXXXXXX',
+   productionCredentials: {
+       "installed": {
+           "client_id": "XXXXXXXXXXXXXX",
+           "project_id": "XXXXXXXXXXXXXX",
+           "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+           "token_uri": "https://oauth2.googleapis.com/token",
+           "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+           "client_secret": "XXXXXXXXXXXXXX",
+           "redirect_uris":[
+               "https://XXXXXXXXXXXXXX/calendar/token/set",
+               "http://localhost:5001"
+           ]
+       }
+   },
+   localCredentials: {
+       "installed": {
+           "client_id": "XXXXXXXXXXXXXX",
+           "project_id": "XXXXXXXXXXXXXX",
+           "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+           "token_uri": "https://oauth2.googleapis.com/token",
+           "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+           "client_secret": "XXXXXXXXXXXXXX",
+           "redirect_uris":[
+               "https://XXXXXXXXXXXXXX/calendar/token/set",
+               "http://localhost:5001"
+           ]
+       }
+   },
+};
+
+env.googleCalendar.getCredentials = function () {
+   const runningRemotely = process.env.GCLOUD_PROJECT;
+   return runningRemotely ? this.productionCredentials : this.localCredentials;
+};
+
+module.exports = env;
+`
 
 # Configuring Google Calendar
 ## Relevant Resources
@@ -63,57 +135,6 @@ Google Cloud Platform Console: https://console.cloud.google.com/home/
 
 Make sure the permission is set to “Make changes to events”.
 
-
-# PLACE HOLDER [DELETE AFTER INTEGRATION OF INFO INTO THE WIKI]
-
-### Installation
-
-required packages:
-
-cd functions
-npm install mongodb express mocha chai moment moment-timezone request googleapis@39 date-fns axios --save
-npm install -D nodemon
-
-### log out and log back in with new account if previously initialized the project with another
-
-$ firebase logout
-$ firebase login
-
-### Firebase init, use legos gmail account
-
-$ npm install -g firebase-tools
-
-$ firebase init hosting
-
-$ firebase init functions
-
-### for local testing
-
-$ firebase serve --only hosting,functions
-
-### for production deployment
-
-$ firebase deploy --only hosting,functions
-
-### for local debugging using emulators
-
-$ firebase emulators:start --inspect-functions
-
-### runs all unit tests
-
-$ npm test  
-$ npm run dev
-
-### google calendar notes
-
-https://developers.google.com/calendar/api/quickstart/nodejs
-
-https://developers.google.com/calendar/api/guides/auth
-
-https://console.cloud.google.com/apis/api/calendar-json.googleapis.com/credentials?authuser=2&project=poised-resource-327222
-
-https://console.cloud.google.com/apis/credentials/consent?authuser=2&project=poised-resource-327222
-
 # Build and Release
 ## Relevant Resources
 https://expressjs.com/en/starter/hello-world.html
@@ -124,4 +145,3 @@ Within the body of the project, launch profiles for VSCode along with the source
 ![express_launch_0](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/express_launch_0.png?raw=true)
 
 ![express_launch_1](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/express_launch_1.png?raw=true)
-
