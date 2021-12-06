@@ -35,3 +35,6 @@ https://docs.atlas.mongodb.com/getting-started/
 7. Update the env.js file within the project with the password from the earlier step, the connection string, and the database name. The authors of this project have the database name defaulted to cs530, but you are free to update the name to another value more appropriate to your project.
 
     ![mongo_config_3](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mongo_config_3.png?raw=true)
+
+# Addition of Categories
+To add or remove category tags that use can subscribe to, this can simply be done by adding or removing items from the "Categories" collection with MongoDB.
