@@ -12,13 +12,9 @@ In the case a new 'env.js' is required, the contents of the 'env.js' file should
 const env = {};
 
 env.runtime = {
-
    node: (typeof process === 'object' && typeof require === 'function'),
-
    service: (typeof importScripts === 'function'),
-
    browser: (typeof window === 'object'),
-
 };
 
 
