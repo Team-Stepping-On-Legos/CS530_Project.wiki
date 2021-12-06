@@ -17,111 +17,64 @@ env.runtime = {
    browser: (typeof window === 'object'),
 };
 
-
 env.hostAddress = 'http://localhost';
-
 env.httpPort = 5001;
 
 // users have to update everything below with their own values
-
 env.remoteWebHooksAddress = 'https://XXXXXXXXXXXXXX';
-
 env.mongoDbPassword = 'XXXXXXXXXXXXXX';
-
 env.databaseName = 'cs530';
-
 env.mongoDbConnectionString = `mongodb+srv://app:${env.mongoDbPassword}@cluster0.akayx.mongodb.net/${env.databaseName}?retryWrites=true&w=majority`;
 
-
 env.firebaseMessageEndpoint = 'https://fcm.googleapis.com/fcm/send';
-
 env.firebaseMessagePrivateKey = 'XXXXXXXXXXXXXX';
-
 env.googleCalendarPushNotificationsEmail = "XXXXXXXXXXXXXX@gmail.com";
-
 env.googleCalendarPushNotificationsWatchUrl = "https://www.googleapis.com/calendar/v3/calendars/" + env.googleCalendarPushNotificationsEmail + "/events/watch";
 
 env.googleAcctClientID = "XXXXXXXXXXXXXX";
-
 env.googleAcctClientSecret = "XXXXXXXXXXXXXX";
-
 env.googleAcctApiKey = "XXXXXXXXXXXXXX";
 
-
 env.googleCalendar = {
-
    clientId: 'XXXXXXXXXXXXXX',
-
    clientSecret: 'XXXXXXXXXXXXXX',
-
    calendarId: 'XXXXXXXXXXXXXX',
-
    productionCredentials: {
 
        "installed": {
-
            "client_id": "XXXXXXXXXXXXXX",
-
            "project_id": "XXXXXXXXXXXXXX",
-
            "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-
            "token_uri": "https://oauth2.googleapis.com/token",
-
            "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-
            "client_secret": "XXXXXXXXXXXXXX",
-
            "redirect_uris":[
-
                "https://XXXXXXXXXXXXXX/calendar/token/set",
-
                "http://localhost:5001"
-
            ]
-
        }
-
    },
 
    localCredentials: {
-
        "installed": {
-
            "client_id": "XXXXXXXXXXXXXX",
-
            "project_id": "XXXXXXXXXXXXXX",
-
            "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-
            "token_uri": "https://oauth2.googleapis.com/token",
-
            "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-
            "client_secret": "XXXXXXXXXXXXXX",
-
            "redirect_uris":[
-
                "https://XXXXXXXXXXXXXX/calendar/token/set",
-
                "http://localhost:5001"
-
            ]
-
        }
-
    },
-
 };
 
 env.googleCalendar.getCredentials = function () {
-
    const runningRemotely = process.env.GCLOUD_PROJECT;
-
    return runningRemotely ? this.productionCredentials : this.localCredentials;
-
 };
-
 
 module.exports = env;
 ```
