@@ -10,9 +10,6 @@ Due to the fact that the Mobile Application replies heavily on information provi
 
 ![mobile_update_api_endpoints](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_update_api_endpoints.png?raw=true)
 
-# Build and Release
-
-
 ### Configuring Firebase Messaging
 To configure the mobile project to utilize Firebase messaging the steps defined in the below help documents should be followed, utilizing the relevant information for your project.
 * Firebase setup for Android https://firebase.google.com/docs/flutter/setup?platform=android
@@ -78,3 +75,5 @@ In the case a new 'google-services.json' is required, the contents of the 'env.j
 }
 
 '''
+
+# Build and Release
