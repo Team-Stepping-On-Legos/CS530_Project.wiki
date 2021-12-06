@@ -62,11 +62,11 @@ As a prerequisite to this process, the below items are required:
 
 4. Enter a description and include the bundle id from your app.
 
-The bundle id can be found in the runner within the ‘General’ tab
+5. The bundle id can be found in the runner within the ‘General’ tab
 
-Include a device registered to the developer account if you plan on installing directly to that device.
+6. Include a device registered to the developer account if you plan on installing directly to that device.
 
-5. Scroll down within the developer account and enable the push notifications capability.
+7. Scroll down within the developer account and enable the push notifications capability.
 
     ![apple_9](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_9.png?raw=true)
 
