@@ -36,7 +36,7 @@ As a prerequisite to this process, the below items are required:
 
 ## Changes that need to be made within the apple developer profile
 
-Registering a Key
+### Registering a Key
 
 An APN key must be registered and uploaded to firebase in order to give FCM access over the Apple Push Notification Service (or APNs). Within the apple developer profile enter the link in the sidebar called ‘Certificates, Identifiers and Profiles’, Click on the Certificates tab and add a ‘Apple Push Notifications service’ to the certificate.
 
@@ -50,7 +50,7 @@ The file should be uploaded into the firebase console. Navigate to your firebase
 
     ![apple_7](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_7.png?raw=true)
 	
-## Registering an App Identifier
+### Registering an App Identifier
 
 Navigate to the identifiers tab within the apple developer sidebar
 
@@ -70,7 +70,7 @@ Scroll down within the developer account and enable the push notifications capab
 
     ![apple_9](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_9.png?raw=true)
 
-##Generating a provisioning profile
+### Generating a provisioning profile
 
 Under the profiles tab, navigate to register a new profile.
 
