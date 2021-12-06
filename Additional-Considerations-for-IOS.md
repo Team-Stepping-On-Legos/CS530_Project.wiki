@@ -82,5 +82,5 @@ As a prerequisite to this process, the below items are required:
 
     ![apple_11](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_11.png?raw=true)
 
-4. Make sure that the team and bundle identifier match between the apple developer profile and xcode
+4. Make sure that the team and bundle identifier match between the apple developer profile and XCode
 
