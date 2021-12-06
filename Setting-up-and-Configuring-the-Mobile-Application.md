@@ -37,4 +37,4 @@ To create a released build like the one shown below, it is recommended that you 
 ![mobile_update_dependencies](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_update_dependencies.png?raw=true)
 
 ## IOS
-For build and release for IOS, see https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Additional-Considerations-for-IOS
+For build and release for IOS, see https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Additional-Considerations-for-IOS.
