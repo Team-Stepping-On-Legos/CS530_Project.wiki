@@ -2,6 +2,13 @@
 Welcome to the team Stepping On Legos, Voluntary Spam project wiki! This project was built by the Stepping on Legos team for the Advanced Software Engineering class, CS530, at Central Connecticut State University (CCSU). The intent of the project is such that it the project could be extended and/or tailored to specific use-cases by future teams of CCSU students. In the spirit of this goal a detailed wiki detailing the project design and configuration instructions has been provided here.
 
 # Project Design
+## Project Objectives
+The objecting of the project is to create a framework that achieve the following ends:
+* A mobile application that can allows users to subscribe to one or more category tags and to receive information about events and receive notifications tagged with those categories
+
+* An interface that allows an event coordinator to create/maintain/delete events on a central calendar such as a google calendar and to send information about those events via push notification to the users' mobile devices. These events are tagged with one or more categories such that the information is only sent to users that have subscribed to those category tags.
+
+## Project Architecture
 The project is composed of several separate components, designed to be interoperable with one another. These components are as follows:
 * Mobile application
 * An Express server
@@ -35,4 +42,4 @@ Details on how to configure a new instance of the project can be found at the fo
 
 * [Setting up and Configuring the Database](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Setting-up-and-Configuring-the-Database)
 * [Setting Up and Configuring the Express Server](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Setting-Up-and-Configuring-the-Express-Server)
-* [https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Setting-up-and-Configuring-the-Mobile-Application](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Setting-up-and-Configuring-the-Mobile-Application)
+* [Setting up and Configuring the Mobile Application](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Setting-up-and-Configuring-the-Mobile-Application)
