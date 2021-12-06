@@ -21,7 +21,9 @@ As part of this process the project must must to conform to the contract require
 
 ![mobile_update_firebase_json](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_update_firebase_json.png?raw=true)
 
-Due to the sensitive nature of these files have been kept kept out of source control. These files should be generated using  the file generation tool provided in the firebase project associated with your instance of this project. These files will then need to be manually distributed to the build of the project.
+Note that due to the sensitive nature of these files have been kept kept out of source control. 
+
+These files should be generated using  the file generation tool provided in the firebase project associated with your instance of this project. These files will then need to be manually distributed to the build of the project.
 
 ![mobile_firebase_generate_plist](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_firebase_generate_plist.png?raw=true)
 
