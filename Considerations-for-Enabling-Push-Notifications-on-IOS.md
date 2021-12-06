@@ -38,49 +38,49 @@ As a prerequisite to this process, the below items are required:
 
 ### Registering a Key
 
-An APN key must be registered and uploaded to firebase in order to give FCM access over the Apple Push Notification Service (or APNs). Within the apple developer profile enter the link in the sidebar called ‘Certificates, Identifiers and Profiles’, Click on the Certificates tab and add a ‘Apple Push Notifications service’ to the certificate.
+1. An APN key must be registered and uploaded to firebase in order to give FCM access over the Apple Push Notification Service (or APNs). Within the apple developer profile enter the link in the sidebar called ‘Certificates, Identifiers and Profiles’, Click on the Certificates tab and add a ‘Apple Push Notifications service’ to the certificate.
 
     ![apple_5](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_5.png?raw=true)
 
-Once the key is created, you must download the file and copy the key ID.
+2. Once the key is created, you must download the file and copy the key ID.
 
     ![apple_6](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_6.png?raw=true)
 
-The file should be uploaded into the firebase console. Navigate to your firebase console, then your project. Next to the project overview click the cog and go to ‘project settings’. From the tabs at the top, navigate to cloud messaging. Under the ‘Apple app configuration’ section there will be a spot to include a file with a key ID, the team ID should be found by navigating to https://developer.apple.com/account/#/membership and scrolling down until you find your team ID. Include that here as well.
+3 The file should be uploaded into the firebase console. Navigate to your firebase console, then your project. Next to the project overview click the cog and go to ‘project settings’. From the tabs at the top, navigate to cloud messaging. Under the ‘Apple app configuration’ section there will be a spot to include a file with a key ID, the team ID should be found by navigating to https://developer.apple.com/account/#/membership and scrolling down until you find your team ID. Include that here as well.
 
     ![apple_7](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_7.png?raw=true)
 	
 ### Registering an App Identifier
 
-Navigate to the identifiers tab within the apple developer sidebar
+1. Navigate to the identifiers tab within the apple developer sidebar
 
-Press the + button next to the word Identifiers
+2. Press the + button next to the word Identifiers
 
-Create a new app Id, click next, then select App and click continue.
+3. Create a new app Id, click next, then select App and click continue.
 
     ![apple_8](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_8.png?raw=true)
 
-Enter a description and include the bundle id from your app.
+4. Enter a description and include the bundle id from your app.
 
 The bundle id can be found in the runner within the ‘General’ tab
 
 Include a device registered to the developer account if you plan on installing directly to that device.
 
-Scroll down within the developer account and enable the push notifications capability.
+5. Scroll down within the developer account and enable the push notifications capability.
 
     ![apple_9](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_9.png?raw=true)
 
 ### Generating a provisioning profile
 
-Under the profiles tab, navigate to register a new profile.
+1. Under the profiles tab, navigate to register a new profile.
 
-Check off ‘iOS App Development’ and click continue
+2. Check off ‘iOS App Development’ and click continue
 
     ![apple_10](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_10.png?raw=true)
 
-From the drop down select the app ID you just created
+3. From the drop down select the app ID you just created
 
     ![apple_11](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_11.png?raw=true)
 
-Make sure that the team and bundle identifier match between the apple developer profile and xcode
+4. Make sure that the team and bundle identifier match between the apple developer profile and xcode
 
