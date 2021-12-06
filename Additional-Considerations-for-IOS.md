@@ -10,7 +10,7 @@ As a prerequisite to this process, the below items are required:
 * Homebrew - https://brew.sh/ 
 * Pods - https://formulae.brew.sh/formula/cocoapods
 
-# Configuring XCode and IOS development profile to allow for build and test on IOS
+# Configuring XCode and IOS Development Profile
 
 ## Changes to XCode 
 
