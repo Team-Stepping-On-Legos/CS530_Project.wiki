@@ -1,3 +1,8 @@
+# Setting up NodeJS and Express
+NodeJS and Express are industry standard packages used for setting up a server. Help regarding the basics of NodeJS and Express can be found at https://expressjs.com/en/starter/hello-world.html and numerous other resources.
+
+The process of setting up an express server will entail following the steps listed in the help document above using a valid configuration of this project pulling the dependent packages by using the 'npm install' command.
+
 # Configuring Environment Files
 The env.js file contains all of the connection information the application needs. However, because of the sensitive nature of the information in the file, it should be kept out of source control. If the file is updated, it will need to be manually distributed to the new instance of the project.
 
@@ -185,11 +190,7 @@ Google Cloud Platform Console: https://console.cloud.google.com/home/
 
 Make sure the permission is set to “Make changes to events”.
 
-# Build and Release
-## Relevant Resources
-https://expressjs.com/en/starter/hello-world.html
-
-## Express Build/Run Process
+# Express Build/Run Process
 Within the body of the project, launch profiles for VSCode along with the source code have been provided. This should allow you to build and run the application from the Debug panel within VSCode. If you are using another editor or using the command line, you may need different invocations to run the code. However, “npm app.js” from the project directory should launch the program.
 
 ![express_launch_0](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/express_launch_0.png?raw=true)
