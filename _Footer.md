@@ -3,6 +3,7 @@
 
 Installing Firebase CLI locally
 
+
 $ npm install -g firebase-tools
 $ firebase login
 $ firebase init
