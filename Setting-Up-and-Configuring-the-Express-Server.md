@@ -8,7 +8,7 @@ The env.js file contains all of the connection information the application needs
 
 The contents of the 'env.js' file should be the follows, with the exception that all values 'XXXXXXXXXXXXXX' are replaced with the appropriate values for your project. Please also note that the below excerpt has been set up to be hosted on localhost on port 5001; these values can be changed as appropriate to your project. 
 
-`
+```
 const env = {};
 
 env.runtime = {
@@ -128,7 +128,7 @@ env.googleCalendar.getCredentials = function () {
 
 
 module.exports = env;
-`
+```
 
 
 # Configuring Google Calendar
