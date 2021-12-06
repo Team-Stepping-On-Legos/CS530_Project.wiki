@@ -17,63 +17,15 @@ To configure the mobile project to utilize Firebase messaging the steps defined 
 * Firebase Messaging https://firebase.flutter.dev/docs/messaging/usage/
 * Send Messages to topics https://firebase.flutter.dev/docs/messaging/server-integration/#send-messages-to-topics
 
-As part of this process the project must must to conform to the contract required by google services. What this entails is that a 'google-services.json' has been provided within the project as shown below and that the conforms expected format. 
+As part of this process the project must must to conform to the contract required by google services. What this entails is that a 'google-services.json'  has been provided within the project for android and GoogleServicea-info.plist for IOS at the location in the file directory shown below.
 
 ![mobile_update_firebase_json](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_update_firebase_json.png?raw=true)
 
-Due to the sensitive nature of this file it has been kept kept out of source control. If the file is updated, this file will need to be manually distributed to the build of the project.
+Due to the sensitive nature of these files have been kept kept out of source control. These files should be generated using  the file generation tool provided in the firebase project associated with your instance of this project. These files will then need to be manually distributed to the build of the project.
 
-In the case a new 'google-services.json' is required, the contents of the 'env.js' file should conform to the format shown below, where all 'XXXXXXXXXXXXXX' values have been replaced by the appropriate values for your project.
+![mobile_firebase_generate_plist](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_firebase_generate_plist.png?raw=true)
 
-```
-{
-  "project_info": {
-    "project_number": "XXXXXXXXXXXXXX",
-    "project_id": "XXXXXXXXXXXXXX",
-    "storage_bucket": "XXXXXXXXXXXXXX"
-  },
-  "client": [
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:XXXXXXXXXXXXXX:android:XXXXXXXXXXXXXX",
-        "android_client_info": {
-          "package_name": "XXXXXXXXXXXXXX"
-        }
-      },
-      "oauth_client": [
-        {
-          "client_id": "XXXXXXXXXXXXXX.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.example.XXXXXXXXXXXXXX",
-            "certificate_hash": "XXXXXXXXXXXXXX"
-          }
-        },
-        {
-          "client_id": "XXXXXXXXXXXXXX.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
-      "api_key": [
-        {
-          "current_key": "XXXXXXXXXXXXXX"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "XXXXXXXXXXXXXX.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
-        }
-      }
-    }
-  ],
-  "configuration_version": "1"
-}
-```
+![mobile_firebase_generate_google_services](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_firebase_generate_google_services.png?raw=true)
 
 # Build and Release
 ## Android
