@@ -9,12 +9,12 @@ The objecting of the project is to create a framework that achieve the following
 * An interface that allows an event coordinator to create/maintain/delete events on a central calendar such as a google calendar and to send information about those events via push notification to the users' mobile devices. These events are tagged with one or more categories such that the information is only sent to users that have subscribed to those category tags.
 
 ## Project Architecture
-The project is composed of several separate components, designed to be interoperable with one another. These components are as follows:
+The project is composed of several separate software components, designed to be interoperable with one another. These components are as follows:
 * Mobile application
 * An Express server
 * A MongoDB database
 
-In conjunction with the components, the application relies on the following services:
+In conjunction with the aforementioned components, the application relies on the following services:
 * Firebase cloud messaging
 * Firebase authentication
 * Google calendar
