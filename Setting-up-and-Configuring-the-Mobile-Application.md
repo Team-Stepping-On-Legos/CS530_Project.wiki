@@ -68,7 +68,9 @@ In the case a new 'google-services.json' is required, the contents of the 'env.j
   ],
   "configuration_version": "1"
 }
+
 '''
+
 ## Configuring Endpoints
 Due to the fact that the Mobile Application replies heavily on information provided by the express server, the appropriate end-point url must be updated to reflect the URL for your project. If no changes have being made to the Express API defined within this project, then only the 'baseURL' value must be updated with appropriate URL for your project.
 
