@@ -46,7 +46,7 @@ As a prerequisite to this process, the below items are required:
 
     ![apple_6](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_6.png?raw=true)
 
-3 The file should be uploaded into the firebase console. Navigate to your firebase console, then your project. Next to the project overview click the cog and go to ‘project settings’. From the tabs at the top, navigate to cloud messaging. Under the ‘Apple app configuration’ section there will be a spot to include a file with a key ID, the team ID should be found by navigating to https://developer.apple.com/account/#/membership and scrolling down until you find your team ID. Include that here as well.
+3. The file should be uploaded into the firebase console. Navigate to your firebase console, then your project. Next to the project overview click the cog and go to ‘project settings’. From the tabs at the top, navigate to cloud messaging. Under the ‘Apple app configuration’ section there will be a spot to include a file with a key ID, the team ID should be found by navigating to https://developer.apple.com/account/#/membership and scrolling down until you find your team ID. Include that here as well.
 
     ![apple_7](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/apple_7.png?raw=true)
 	
