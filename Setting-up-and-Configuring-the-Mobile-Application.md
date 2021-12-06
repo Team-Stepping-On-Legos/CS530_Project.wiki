@@ -27,13 +27,14 @@ These files should be generated using  the file generation tool provided in the 
 
 ![mobile_firebase_generate_plist](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_firebase_generate_plist.png?raw=true)
 
-![mobile_update_dependencies](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_update_dependencies.png?raw=true)
+![mobile_firebase_generate_google_services](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_firebase_generate_google_services.png?raw=true)
+
 
 # Build and Release
 ## Android
 To create a released build like the one shown below, it is recommended that you use VS code and follow the tutorial provided at https://docs.flutter.dev/development/tools/vs-code. As part of this process, if changes to dependencies, assets or other characteristics of the project such as target version, the values in the .yaml file may need to be changed / updated.
 
-![mobile_firebase_generate_google_services](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_firebase_generate_google_services.png?raw=true)
+![mobile_update_dependencies](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_update_dependencies.png?raw=true)
 
 ## IOS
 For build and release for IOS, see https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Additional-Considerations-for-IOS
