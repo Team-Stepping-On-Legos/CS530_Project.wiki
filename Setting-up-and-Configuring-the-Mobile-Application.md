@@ -1,6 +1,6 @@
 # Configuration
 ## Preface
-Since the project involves the use of push notifications, several additional considerations must be made to enable this feature for IOS. Additional information on how this can be done can be found at https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Considerations-for-Mobile-Application-for-Notifications-of-IOS.
+Since the project involves the use of push notifications, several additional considerations must be made to enable this feature for IOS. Additional information on how this can be done can be found at https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Considerations-for-Enabling-Push-Notifications-on-IOS.
 
 Additional information/documentation for the mobile application API can be found at https://team-stepping-on-legos.github.io/CS530_Project_Mobile/
 
