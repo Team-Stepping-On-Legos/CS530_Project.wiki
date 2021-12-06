@@ -146,3 +146,23 @@ Within the body of the project, launch profiles for VSCode along with the source
 ![express_launch_0](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/express_launch_0.png?raw=true)
 
 ![express_launch_1](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/express_launch_1.png?raw=true)
+
+
+
+# Firebase Deployment
+
+
+## Installing Firebase CLI locally  
+
+$ npm install -g firebase-tools  
+$ firebase login  
+$ firebase init  
+
+### for local testing
+$ firebase serve --only hosting,functions
+
+### for local debugging using emulators
+$ firebase emulators:start --inspect-functions
+
+## for remote Firebase deployment
+$ firebase deploy --only hosting,functions
