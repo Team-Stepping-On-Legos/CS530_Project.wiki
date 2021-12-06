@@ -2,6 +2,7 @@
 
 # Configuring End Points
 
+
 # Configuring Google Calendar
 ## Relevant Resources
 Node.Js quick start guide: https://developers.google.com/calendar/api/quickstart/nodejs
@@ -114,5 +115,13 @@ https://console.cloud.google.com/apis/api/calendar-json.googleapis.com/credentia
 https://console.cloud.google.com/apis/credentials/consent?authuser=2&project=poised-resource-327222
 
 # Build and Release
+## Relevant Resources
+https://expressjs.com/en/starter/hello-world.html
 
+## Express Build/Run Process
+Within the body of the project, launch profiles for VSCode along with the source code have been provided. This should allow you to build and run the application from the Debug panel within VSCode. If you are using another editor or using the command line, you may need different invocations to run the code. However, “npm app.js” from the project directory should launch the program.
+
+![express_launch_0](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/express_launch_0.png?raw=true)
+
+![express_launch_1](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/express_launch_1.png?raw=true)
 
