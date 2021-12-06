@@ -10,18 +10,18 @@ Due to the fact that the Mobile Application replies heavily on information provi
 
 ![mobile_update_api_endpoints](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_update_api_endpoints.png?raw=true)
 
-### Configuring Firebase Messaging
+### Configuring Firebase
 To configure the mobile project to utilize Firebase messaging the steps defined in the below help documents should be followed, utilizing the relevant information for your project.
 * Firebase setup for Android https://firebase.google.com/docs/flutter/setup?platform=android
 * Firebase setup for IOS https://firebase.google.com/docs/flutter/setup?platform=ios
 * Firebase Messaging https://firebase.flutter.dev/docs/messaging/usage/
 * Send Messages to topics https://firebase.flutter.dev/docs/messaging/server-integration/#send-messages-to-topics
 
-Additionally for the messaging feature to function as intended, the project must to conform to the contract required by google services. What this entails is that a 'google-services.json' has been provided in the location shown below and that the file is in the expected format. 
+As part of this process the project must must to conform to the contract required by google services. What this entails is that a 'google-services.json' has been provided within the project as shown below and that the conforms expected format. 
 
 ![mobile_update_firebase_json](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_update_firebase_json.png?raw=true)
 
-Due to the sensitive nature of this file it has been kept kept out of source control. If the file is updated, this file will need to be manually distributed to the new instance of the project.
+Due to the sensitive nature of this file it has been kept kept out of source control. If the file is updated, this file will need to be manually distributed to the build of the project.
 
 In the case a new 'google-services.json' is required, the contents of the 'env.js' file should conform to the format shown below, where all 'XXXXXXXXXXXXXX' values have been replaced by the appropriate values for your project.
 
