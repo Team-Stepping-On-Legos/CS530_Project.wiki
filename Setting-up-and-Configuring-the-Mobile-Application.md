@@ -74,6 +74,6 @@ In the case a new 'google-services.json' is required, the contents of the 'env.j
   "configuration_version": "1"
 }
 
-'''
+
 
 # Build and Release
