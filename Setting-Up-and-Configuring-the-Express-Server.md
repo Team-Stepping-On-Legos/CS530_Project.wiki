@@ -4,7 +4,7 @@ NodeJS and Express are industry standard packages used for setting up a server. 
 The process of setting up an express server will entail following the steps listed in the help document above using a valid configuration of this project pulling the dependent packages by using the 'npm install' command.
 
 # Configuring Environment Files
-In order for the project function as intended, the project must to conform to the contract required by the Express framework. What this entails is that a 'env.js' has been provided in the expected format. Due to the sensitive nature of this file it has been kept kept out of source control. If the file is updated, this file will need to be manually distributed to the new instance of the project.
+In order for the project function as intended, the project must to conform to the contract required by the Express framework. What this entails is that a 'env.js' is provided in the topmost directory of the project and that the contents of the file conform to the expected format. Due to the sensitive nature of this file it has been kept kept out of source control and so if the file is updated, it will need to be manually distributed.
 
 In the case a new 'env.js' is required, the contents of the 'env.js' file should conform to the format shown below, where all 'XXXXXXXXXXXXXX' values have been replaced by the appropriate values for your project. Please also note that the below template is pointed to localhost on port 5001, so depending on your needs it may be pertinent to change these values as well. 
 
