@@ -19,7 +19,9 @@ List of API endpoints (usage can be found in the code itself, and Google calenda
     
     GET /
         Returns all Google calendar events directly from their API. 
-        We examine the result set and append any existing notifications for the individual events to the result set.
+
+    GET /?categories=[Category1,Category2...]
+        Returns Google calendar events matching the categories assigned to them in our system
 
     POST /
         Creates a new Google calendar event
