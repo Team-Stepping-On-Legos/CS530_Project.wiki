@@ -31,28 +31,8 @@ The second user interface is the web-view. This interface is designed to be used
 
 # Configuring the project
 
+Details on how to configure a new instance of the project can be found at the following sources:
 
-
-
-
-User Manual for Application as is
-	Mobile
-	Web
-
-Setting up Server for hosting
-
-  -Setting up and configuring Firebase
-
-  -Setting up and configuring new Mongo instance
-
-    -Setting up new MongoDB, and configuring tables
-
-    -Setting up tables values (i.e. categories)
-
-  -Setting up Google Calendar with the Application
-
-  -Setting up local manifest/environment files and endpoint values
-
-Setting up Endpoint project files in the flutter app
-
-Setting up Apple ID for new project
+* [Setting up and Configuring the Database](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Setting-up-and-Configuring-the-Database)
+* [Setting Up and Configuring the Express Server](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Setting-Up-and-Configuring-the-Express-Server)
+* [https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Setting-up-and-Configuring-the-Mobile-Application](https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki/Setting-up-and-Configuring-the-Mobile-Application)
