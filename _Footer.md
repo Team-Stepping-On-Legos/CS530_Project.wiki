@@ -1,8 +1,7 @@
 # Firebase Deployment
 
 
-Installing Firebase CLI locally
-
+Installing Firebase CLI locally  
 
 $ npm install -g firebase-tools
 $ firebase login
