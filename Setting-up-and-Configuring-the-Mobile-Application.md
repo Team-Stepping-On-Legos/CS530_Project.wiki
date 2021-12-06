@@ -26,7 +26,6 @@ Due to the sensitive nature of this file it has been kept kept out of source con
 In the case a new 'google-services.json' is required, the contents of the 'env.js' file should conform to the format shown below, where all 'XXXXXXXXXXXXXX' values have been replaced by the appropriate values for your project.
 
 '''
-
 {
   "project_info": {
     "project_number": "XXXXXXXXXXXXXX",
@@ -74,8 +73,6 @@ In the case a new 'google-services.json' is required, the contents of the 'env.j
   ],
   "configuration_version": "1"
 }
-
 '''
-
 
 # Build and Release
