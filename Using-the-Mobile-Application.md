@@ -16,7 +16,9 @@ Once this has been done, the user will be directed to the home screen. Note that
 ![mobile_home](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_home.PNG?raw=true)
 
 # Subscribing to Category Tags
-Subscribing 
+Subscribing to categories tags can be done by pressing the 'GET NOTIFIED' tile on the home screen. Pressing on this tile will bringing up a new screen with a list of categories like the one shown below.
+
+![mobile_home](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_home.PNG?raw=true)
 
 # Notifications
 ## Receiving and Interacting with Events
@@ -25,7 +27,9 @@ Notifications are sent an event coordinator through from a central server. These
 These notifications can also be directly associated with a particular event. If the notification is associated with an event, the user can press the notification to open the mobile application showing the associated event.
 
 ## Notification History
+To view past notifications related to the category tags the user is subscribed to, you can press the 'NOTIFICATION HISTORY' tile. Doing so will bring up the following screen. 
 
+![mobile_event_history](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_event_history.PNG?raw=true)
 
 # Calendar 
 ## Interacting with the calendar
