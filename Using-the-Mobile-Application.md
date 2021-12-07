@@ -48,5 +48,7 @@ In the same region of the screen, a hamburger menu can also be pressed to change
 ![mobile_change_calendar_view](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_change_calendar_view.PNG?raw=true)
 
 ## Interacting with events
+To interact with an event, press the event tile on the event calendar. Pressing an event will bring up the below menu.
 
+![mobile_select_event](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_select_event.PNG?raw=true)
 
