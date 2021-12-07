@@ -39,7 +39,13 @@ To view the calendar, press the 'EVENTS CALENDAR' tile on the home screen. This 
 
 ![mobile_calendar](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_calendar.PNG?raw=true)
 
+From this screen, the user can scan through the list of events. Note that only events available to all users or events tagged with category tags the user has subscribed to will appear in this calendar view.
 
+To return to return the view to be centers on the current date, you can press the small calendar icon in the top right corner of the screen.
+
+In the same region of the screen, a hamburger menu can also be pressed to change to calendar view to Day/Month/Year/Schedule. Note that Schedule is the default view.
+
+![mobile_change_calendar_view](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_change_calendar_view.PNG?raw=true)
 
 ## Interacting with events
 
