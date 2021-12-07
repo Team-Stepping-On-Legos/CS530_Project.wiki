@@ -15,3 +15,9 @@ An event can be created by clicking on the white space on the calendar widget, w
 
 ![webapp_event](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/webapp_event.png?raw=true)
 
+From this window, time, date, title, and description can be set and categories can be applied by pressing the 'SAVE' button at the bottom right. 
+
+Additionally, if an event already present on the calendar is clicked, the same modal window will be brought up populated with the information for that event. The properties of this event can then be edited. These changes can be cancelled by pressing the 'CANCEL' button on the bottom left, or if you wish to delete the event, the hamburger menu can be selected and 'DELETE' selected from the options.
+
+![webapp_event_delete](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/webapp_event_delete.png?raw=true)
+
