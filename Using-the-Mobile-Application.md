@@ -9,7 +9,7 @@ The mobile application can do the following things:
 # App Start-up
 In order to register the instance of the application with the Firebase messaging service, the start process must be completed. This can be done simply by pressing the 'Get Started' button on the start screen.
 
-![mobile_get_started](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_get_started.PNG?raw=true)
+![mobile_home](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_home.PNG?raw=true)
 
 Once this has been done, the user will be directed to the home screen. Note that on future uses of the application, the user will automatically be directed to the home screen. 
 
