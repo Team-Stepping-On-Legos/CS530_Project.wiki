@@ -23,7 +23,7 @@ Subscribing to categories tags can be done by pressing the 'GET NOTIFIED' tile o
 From this screen, changing the subscriptions can be made by toggling any of the categories present in the list, then pressing the 'SUBSCRIBE' button on the bottom. 
 
 # Notifications
-## Receiving and Interacting with Events
+## Receiving and Interacting with Notifications
 Notifications are sent an event coordinator through from a central server. These notifications can be tagged with certain category tags. You will only receive notifications tagged with category tags that you have subscribed to and notifications sent to all users.
 
 These notifications can also be directly associated with a particular event. If the notification is associated with an event, the user can press the notification to open the mobile application showing the associated event.
@@ -35,6 +35,11 @@ To view past notifications related to the category tags the user is subscribed t
 
 # Calendar 
 ## Interacting with the calendar
+To view the calendar, press the 'EVENTS CALENDAR' tile on the home screen. This will bring up the events screen, similar to the image below.
+
+![mobile_calendar](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_calendar.PNG?raw=true)
+
+
 
 ## Interacting with events
 
