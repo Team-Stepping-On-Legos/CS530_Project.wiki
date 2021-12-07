@@ -29,7 +29,13 @@ To send a notification not associated with any particular event, this can be don
 
 ![webapp_notify_all](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/webapp_notify_all.png?raw=true)
 
+From this window, a push notification can be constructed. This 'Title' field will be the title of the push notification and the 'Message' field will be the body, as seen below. 
+
+![mobile_notification_example](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_notification_example.PNG?raw=true)
+
+Furthermore, category tags can be applied to the message so the message is only pushed to users who have subscribed to the selected categories. If no category tags are applied however, then the notification will be sent to all users.
+
+To send a notification, press the 'SEND' button on the bottom right, otherwise, you can press the 'CANCEL' in the bottom right to discard the notification draft.
+
 ## Sending Event Notifications 
-
-To send a notification associated to a particular event, the 'NOTIFY' button 
-
+Notifications can also be sent directly connected to a particular event. To do this simple select the event on the calendar that you are interested in sending a notification about to bring up the 'Event' modal window. Then, to generate the notification, the 'NOTIFY...' button on the bottom right of the modal window should be clicked to bring the 'Notification' window to the foreground. This window will then be able to be interacted with as described in the 'Sending General Notifications' section of this document.
