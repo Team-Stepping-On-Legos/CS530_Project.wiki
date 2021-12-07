@@ -52,3 +52,8 @@ To interact with an event, press the event tile on the event calendar. Pressing 
 
 ![mobile_select_event](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_select_event.PNG?raw=true)
 
+From this menu, the user can either mute/mute all notifications associated with the particular event by pressing the 'Mute' option. Additionally the event can be opened by selecting 'Open', which will bring up the below screen.
+
+![mobile_view_event](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_view_event.PNG?raw=true)
+
+From this screen details about the event and notification history can be seen.
