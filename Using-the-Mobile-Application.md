@@ -18,7 +18,9 @@ Once this has been done, the user will be directed to the home screen. Note that
 # Subscribing to Category Tags
 Subscribing to categories tags can be done by pressing the 'GET NOTIFIED' tile on the home screen. Pressing on this tile will bringing up a new screen with a list of categories like the one shown below.
 
-![mobile_home](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_home.PNG?raw=true)
+![mobile_subscribe](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_subscribe.PNG?raw=true)
+
+From this screen, changing the subscriptions can be made by toggling any of the categories present in the list, then pressing the 'SUBSCRIBE' button on the bottom. 
 
 # Notifications
 ## Receiving and Interacting with Events
