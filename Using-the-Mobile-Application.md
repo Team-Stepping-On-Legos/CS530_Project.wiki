@@ -7,6 +7,8 @@ The mobile application can do the following things:
 * View past notifications
 
 # App Start-up
-In order to register the instance of the application with the Firebase messaging service, the start process must be completed. 
+In order to register the instance of the application with the Firebase messaging service, the start process must be completed. This can be done simply by pressing the 'Get Started' button on the start screen.
 
 ![mobile_get_started](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_get_started.PNG?raw=true)
+
+Once this has been done, this is no longer needed unless the application is reinstalled on the device.
