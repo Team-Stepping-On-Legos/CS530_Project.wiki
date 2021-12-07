@@ -16,13 +16,20 @@ Once this has been done, the user will be directed to the home screen. Note that
 ![mobile_get_started](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_get_started.PNG?raw=true)
 
 # Subscribing to Category Tags
+Subscribing 
+
+# Notifications
+## Receiving and Interacting with Events
+Notifications are sent an event coordinator through from a central server. These notifications can be tagged with certain category tags. You will only receive notifications tagged with category tags that you have subscribed to and notifications sent to all users.
+
+These notifications can also be directly associated with a particular event. If the notification is associated with an event, the user can press the notification to open the mobile application showing the associated event.
+
+## Notification History
+
 
 # Calendar 
 ## Interacting with the calendar
 
 ## Interacting with events
 
-# Notification History
 
-# Notifications
-When a notif
