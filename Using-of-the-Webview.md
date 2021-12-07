@@ -13,5 +13,5 @@ To interact with the calendar, a set of buttons is provided at the top left hand
 # Creating Events
 An event can be created by clicking on the white space on the calendar widget, which will bring up the below 'Event' modal window.
 
-![webapp_event](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/webapp_event.PNG?raw=true)
+![webapp_event](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/webapp_event.png?raw=true)
 
