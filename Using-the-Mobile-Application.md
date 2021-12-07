@@ -11,4 +11,18 @@ In order to register the instance of the application with the Firebase messaging
 
 ![mobile_get_started](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_get_started.PNG?raw=true)
 
-Once this has been done, this is no longer needed unless the application is reinstalled on the device.
+Once this has been done, the user will be directed to the home screen. Note that on future uses of the application, the user will automatically be directed to the home screen. 
+
+![mobile_get_started](https://github.com/Team-Stepping-On-Legos/CS530_Project/blob/main/WikiImages/mobile_get_started.PNG?raw=true)
+
+# Subscribing to Category Tags
+
+# Calendar 
+## Interacting with the calendar
+
+## Interacting with events
+
+# Notification History
+
+# Notifications
+When a notif
